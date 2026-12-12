@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main()
+{
+    int x = -121, rev = 0, rem;
+    if (x < 0)
+    {
+        printf("false");
+    }
+    return 0;
+}
+Output -121
+false 
