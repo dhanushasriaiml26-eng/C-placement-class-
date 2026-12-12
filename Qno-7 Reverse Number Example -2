@@ -1,0 +1,14 @@
+#include <stdio.h>
+int main()
+{
+    int x = -123, rev = 0, rem;
+    while (x != 0)
+    {
+        rem = x % 10;
+        rev = rev * 10 + rem;
+        x = x / 10;
+    }
+    printf("Output: %d", rev);
+    return 0;
+}
+Output:-321
