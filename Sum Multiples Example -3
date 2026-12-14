@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main()
+{
+    int n = 9, sum = 0;
+    for(int i = 1; i <= n; i++)
+    {
+        if(i % 3 == 0 || i % 5 == 0 || i % 7 == 0)
+        {
+            sum = sum + i;
+        }
+    }
+    printf("Sum of Multiples = %d", sum);
+    return 0;
+}
+Output:Sum of Multiples:30
