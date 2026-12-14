@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main()
+{
+    int num, sum, rem;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    while(num >= 10)
+    {
+        sum = 0;
+        while(num > 0)
+        {
+            rem = num % 10;
+            sum = sum + rem;
+            num = num / 10;
+        }
+        num = sum;
+    }
+    printf("Output: %d", num);
+    return 0;
+}
+Output:Enter a number:38
