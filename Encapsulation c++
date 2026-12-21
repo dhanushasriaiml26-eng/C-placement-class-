@@ -1,0 +1,36 @@
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Employee
+{
+private:
+    string name;
+    float salary;
+
+public:
+    void setvalue(float s, string n)
+    {
+        name = n;
+        salary = s;
+    }
+
+    void display()
+    {
+        cout << "Name: " << name << endl;
+        cout << "Salary: " << salary << endl;
+    }
+};
+
+int main()
+{
+    Employee e;
+
+    e.setvalue(30000, "Ram");
+    e.display();
+
+    return 0;
+}
+Output:Name: Ram
+Salary: 30000
