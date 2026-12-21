@@ -1,0 +1,30 @@
+
+#include <iostream>
+using namespace std;
+
+class Animal
+{
+public:
+    virtual void sound()
+    {
+        cout << "Animal sound" << endl;
+    }
+};
+
+class Cow : public Animal
+{
+public:
+    void sound()
+    {
+        cout << "Moo" << endl;
+    }
+};
+
+int main()
+{
+    Cow c;
+    c.sound();
+
+    return 0;
+}
+Output:Moo
