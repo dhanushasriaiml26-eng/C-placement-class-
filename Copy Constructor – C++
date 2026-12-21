@@ -1,0 +1,37 @@
+
+#include <iostream>
+using namespace std;
+
+class Student
+{
+public:
+    int rollno;
+
+    Student(int r)
+    {
+        rollno = r;
+    }
+
+    Student(Student &s)
+    {
+        rollno = s.rollno;
+    }
+
+    void display()
+    {
+        cout << "Roll No: " << rollno << endl;
+    }
+};
+
+int main()
+{
+    Student s1(10);
+    Student s2(s1);
+
+    s1.display();
+    s2.display();
+
+    return 0;
+}
+Output:Roll No: 10
+Roll No: 10
