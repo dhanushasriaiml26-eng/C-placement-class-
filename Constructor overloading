@@ -1,0 +1,57 @@
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Table
+{
+public:
+    string color;
+    int l, b;
+
+    Table()
+    {
+        cout << "Constructor is created" << endl;
+    }
+
+    Table(string c)
+    {
+        l = 0;
+        b = 0;
+        color = c;
+
+        cout << color << endl;
+    }
+
+    Table(int len, int br)
+    {
+        l = len;
+        b = br;
+        color = "Red";
+
+        cout << l << " " << b << " " << color << endl;
+    }
+
+    Table(int len, int br, string c)
+    {
+        l = len;
+        b = br;
+        color = c;
+
+        cout << l << " " << b << " " << color << endl;
+    }
+};
+
+int main()
+{
+    Table t;
+    Table t1("Blue");
+    Table t2(5, 10);
+    Table t3(5, 100, "Blue Print");
+
+    return 0;
+}
+Output:Constructor is created
+Blue
+5 10 Red
+5 100 Blue Print
