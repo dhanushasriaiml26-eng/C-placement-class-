@@ -1,0 +1,23 @@
+
+#include <iostream>
+using namespace std;
+
+class student
+{
+public:
+    void display()
+    {
+        cout << "Placement class";
+    }
+};
+
+int main()
+{
+    student s;
+    student *p = &s;
+
+    p->display();
+
+    return 0;
+}
+Output:Placement class
