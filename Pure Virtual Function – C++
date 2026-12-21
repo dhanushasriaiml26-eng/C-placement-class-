@@ -1,0 +1,27 @@
+
+#include <iostream>
+using namespace std;
+
+class Dept
+{
+public:
+    virtual void display() = 0;
+};
+
+class IT : public Dept
+{
+public:
+    void display() override
+    {
+        cout << "Welcome to IT";
+    }
+};
+
+int main()
+{
+    IT i;
+    i.display();
+
+    return 0;
+}
+Output:Welcome to IT
