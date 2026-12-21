@@ -1,0 +1,54 @@
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Coding
+{
+public:
+    string lang;
+    int skill;
+
+    void display()
+    {
+        cout << "Coding Skill" << endl;
+    }
+};
+
+class Communication
+{
+public:
+    string voc;
+
+    void show()
+    {
+        cout << "Good communication needs more practice" << endl;
+    }
+};
+Output:Coding Skill
+Good communication needs more practice
+Placement
+
+
+class Placement : public Coding, public Communication
+{
+public:
+    int rank;
+
+    void fun()
+    {
+        cout << "Placement" << endl;
+    }
+};
+
+int main()
+{
+    Placement p;
+
+    p.display();
+    p.show();
+    p.fun();
+
+    return 0;
+}
+Output:
