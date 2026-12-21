@@ -1,0 +1,25 @@
+
+#include <iostream>
+using namespace std;
+
+class AItools
+{
+public:
+    static int user;
+
+    AItools()
+    {
+        cout << user++ << endl;
+    }
+};
+
+int AItools::user = 1;
+
+int main()
+{
+    AItools a[2];
+
+    return 0;
+}
+Output:1
+2
