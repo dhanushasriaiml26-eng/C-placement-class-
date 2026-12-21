@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+    int a = 5;
+    float b = 7.5;
+    void *p, *q;
+    p = &a;
+    q = &b;
+
+    cout << "Integer value = " << *(int*)p << endl;
+    cout << "Float value = " << *(float*)q;
+
+    return 0;
+}
+Output:Integer value = 5
+Float value = 7.5
