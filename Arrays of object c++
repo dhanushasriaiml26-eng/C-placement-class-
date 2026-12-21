@@ -1,0 +1,30 @@
+
+#include <iostream>
+using namespace std;
+
+class College
+{
+public:
+    College()
+    {
+        cout << "Hello" << endl;
+    }
+
+    ~College()
+    {
+        cout << "Destructor created" << endl;
+    }
+};
+
+int main()
+{
+    College b[2];
+    cout << "Late" << endl;
+
+    return 0;
+}
+Output:Hello
+Hello
+Late
+Destructor created
+Destructor created
