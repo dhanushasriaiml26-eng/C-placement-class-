@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+    int a = 5;
+    int &b = a;
+    cout << a << endl;
+    cout << b << endl;
+    b = 25;
+    cout << a << endl;
+    return 0;
+}
+Output:5
+5
+25
