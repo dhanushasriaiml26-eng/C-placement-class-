@@ -1,0 +1,45 @@
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Person
+{
+public:
+    string name;
+};
+
+class Student : public Person
+{
+public:
+    int rollno;
+
+    void display(int r)
+    {
+        cout << "Roll No: " << r << endl;
+    }
+};
+
+class Teacher : public Person
+{
+public:
+    int id;
+
+    void display(int i)
+    {
+        cout << "ID: " << i << endl;
+    }
+};
+
+int main()
+{
+    Teacher t;
+    t.name = "Durai";
+
+    cout << t.name << endl;
+    t.display(3);
+
+    return 0;
+}
+Output:Durai
+ID: 3
